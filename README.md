@@ -1,4 +1,7 @@
-# 🤖 Pumpfun, Raydium Volume & Bundler Comprehensive Bot
+# 💦 Pumpfun, Raydium Volume & Bundler Comprehensive Bot 💦
+
+![Static Badge](https://img.shields.io/badge/tarpan-100%25-pink)
+![GitHub Repo stars](https://img.shields.io/github/stars/tarpanweb3/SOL-PF-RAY-Vol-Sniper-Bundler-Kits)
 
 ## Overview
 
@@ -38,8 +41,8 @@ Ensure that **Node.js** is installed on your system. If not, download and instal
 Clone this repository to your local machine:
 
 ```bash
-git clone https://github.com/T-rustdev/pump.fun-raydium-volume-bundler-total
-cd pump.fun-raydium-volume-bundler-total
+git clone https://github.com/tarpanweb3/SOL-PF-RAY-Vol-Sniper-Bundler-Kits.git
+cd SOL-PF-RAY-Vol-Sniper-Bundler-Kits
 ```
 ## Configuration
 
@@ -114,8 +117,9 @@ Transfer SOL from Sub Wallets: Sends SOL from all sub-wallets back to the main w
 
 Transfer Tokens: Transfers all tokens from the sub-wallets to the wallet address specified during execution.
 
-Quit: Quits the application.
+### 5. Quit: Quits the application.
 ---
-### 📩 Connect
+### 📩 Contact
 
-Telegram: [T-rustdev](https://t.me/T_rustdev)
+- Telegram: @tarpan_tg
+- Discord: @tarpan_web3

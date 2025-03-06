@@ -1,13 +1,13 @@
 {
-  "name": "pf-volume",
+  "name": "pf-ray-volume-bundler",
   "version": "1.0.0",
-  "description": "P.F Volume Bot",
+  "description": "Volume Bot & Bundler on Pump.fun and Raydium",
   "main": "main.js",
   "type": "module",
   "scripts": {
     "start": "node main.js"
   },
-  "author": "Infinity Scripts",
+  "author": "tarpan",
   "license": "ISC",
   "dependencies": {
     "@coral-xyz/anchor": "^0.29.0",
